@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brew Haven Coffee</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        line-height: 1.6;
+        background-color: #f8f5f2;
+        color: #333;
+    }
+
+    header {
+        background: #4b2e2b;
+        color: white;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+    }
+
+    .hero {
+        background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center center/cover;
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+    }
+
+    .hero h2 {
+        font-size: 3rem;
+        background: rgba(0,0,0,0.6);
+        padding: 1rem 2rem;
+        border-radius: 5px;
+    }
+
+    .section {
+        padding: 3rem 2rem;
+        text-align: center;
+    }
+
+    .menu-items {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .card {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+        margin-bottom: 0.5rem;
+        color: #4b2e2b;
+    }
+
+    .about {
+        background: #eee;
+    }
+
+    footer {
+        background: #4b2e2b;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+        margin-top: 2rem;
+    }
+
+    /* Responsive Navigation */
+    @media(max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        header {
+            flex-direction: column;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Brew Haven ☕</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Freshly Brewed Happiness</h2>
+</section>
+
+<section class="section" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+        <div class="card">
+            <h3>Espresso</h3>
+            <p>Rich and bold shot of premium coffee.</p>
+        </div>
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Perfect blend of espresso, milk & foam.</p>
+        </div>
+        <div class="card">
+            <h3>Latte</h3>
+            <p>Smooth espresso with steamed milk.</p>
+        </div>
+        <div class="card">
+            <h3>Mocha</h3>
+            <p>Chocolate flavored coffee delight.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <h2>About Us</h2>
+    <p>
+        At Brew Haven, we believe coffee is more than a drink — it’s an experience.
+        We source the finest beans and craft each cup with passion.
+    </p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@brewhaven.com</p>
+    <p>Phone: +1 234 567 890</p>
+</section>
+
+<footer>
+    <p>© 2026 Brew Haven Coffee | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
